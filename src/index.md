@@ -4,8 +4,8 @@ title: Overview
 
 # Firefox-CI Dashboards
 
-Static dashboards about the Firefox-CI Taskcluster instance. Data is a
-build-time snapshot fetched from cached
+Dashboards about the Firefox-CI Taskcluster instance. Historical metrics use
+build-time snapshots fetched from cached
 [STMO](https://sql.telemetry.mozilla.org) (Redash) query results and refreshed
 on a schedule. See the [source
 repo](https://github.com/mozilla-releng/fxci-dashboards) for more details.
@@ -17,6 +17,8 @@ repo](https://github.com/mozilla-releng/fxci-dashboards) for more details.
 - [Resource Usage](./resource-usage) — usage by user for any project across
   all worker pools, pending time by project, and how Taskcluster priority
   explains the wait.
+- [Task Group Usage](./task-group) — runtimes and estimated costs for a task
+  group, broken down by worker pool and task attempt.
 - [MacOS Test Pools](./macos-test-pools) — task volume, machine-hours and
   estimated utilization for the Intel and Apple Silicon MacOS test pools.
 - [Pending Times](./pending-times) — how long task runs wait for a machine

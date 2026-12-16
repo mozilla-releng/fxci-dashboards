@@ -210,6 +210,10 @@ function kpiMisses() {
 }
 
 export const TABLES = {
+  "task-group-worker-rates": () => [
+    {worker_pool: "cloud/linux", usd_per_hour: 1.66666667, period_start: "2026-11-03", period_end: "2026-12-02"},
+    {worker_pool: "cloud/free", usd_per_hour: 0, period_start: "2026-11-03", period_end: "2026-12-02"}
+  ],
   "backfill-requests": requests,
   "backfill-load": poolLoad,
   "backfill-queue": queue,

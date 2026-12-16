@@ -53,6 +53,12 @@
   queryId: 126750
   secretEnv: REDASH_API_KEY_USAGE
 
+- name: task-group-worker-rates
+  title: "Task Group Usage: billed cloud cost per worker uptime hour by pool"
+  queryId: 133427
+  secretEnv: REDASH_API_KEY_TASK_GROUP_WORKER_RATES
+  columns: [worker_pool, usd_per_hour, period_start, period_end]
+
 - name: pending-times
   title: "Pending Times: daily pending-time histogram by pool, project and priority, plus deadline-exceeded counts"
   queryId: 126751

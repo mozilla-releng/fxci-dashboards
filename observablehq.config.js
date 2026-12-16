@@ -30,7 +30,8 @@ export default {
       name: "General",
       open: true,
       pages: [
-        {name: "Usage", path: "/hourly-usage"}
+        {name: "Usage", path: "/hourly-usage"},
+        {name: "Task Group Usage", path: "/task-group"}
       ]
     },
     {
