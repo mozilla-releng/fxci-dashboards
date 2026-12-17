@@ -14,13 +14,21 @@
   "dependencies": {
     "@observablehq/framework": "^1.13.4",
     "apache-arrow": "^21.2.0",
-    "js-yaml": "^5.2.1",
+    "js-yaml": "^5.6.0",
     "parquet-wasm": "^0.7.2"
   },
   "devDependencies": {
     "playwright": "1.61.1",
     "prettier": "^3.3.3",
-    "rimraf": "^5.0.5"
+    "rimraf": "^6.1.5"
+  },
+  "overrides": {
+    "@observablehq/framework": {
+      "@rollup/plugin-commonjs": "^28.0.9",
+      "esbuild": "^0.28.2",
+      "glob": "^15.0.5",
+      "tar": "^8.1.9"
+    }
   },
   "engines": {
     "node": ">=22"
